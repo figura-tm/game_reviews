@@ -6,5 +6,9 @@
   "ctr": {
     "rating": 3.0,
     "count": 1
+  },
+  "ch": {
+    "rating": 0.0,
+    "count": 0
   }
 }
