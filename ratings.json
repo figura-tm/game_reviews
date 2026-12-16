@@ -2,5 +2,9 @@
   "ctr": {
     "rating": 3.0,
     "count": 1
+  },
+  "ctw": {
+    "rating": 5.0,
+    "count": 1
   }
 }
